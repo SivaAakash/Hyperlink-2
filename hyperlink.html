@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hyperlinks with CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+            background-color: #007BFF;
+            padding: 8px 12px;
+            border-radius: 5px;
+            margin: 5px 0;
+            display: inline-block;
+        }
+
+        a:hover {
+            background-color: #0056b3;
+        }
+
+        .section {
+            margin-top: 300px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+
+        .top-link {
+            background-color: #28a745;
+        }
+
+        .top-link:hover {
+            background-color: #1e7e34;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="top">Hyperlink</h1>
+
+    <h2>External Link</h2>
+    <a href="https://www.google.com" target="_blank">
+        Visit Google
+    </a>
+
+    <hr>
+
+    <h2>Internal Link</h2>
+    <a href="#section1">
+        Go to Section 1
+    </a>
+
+    <div class="section" id="section1">
+        <h2>Section 1</h2>
+        <p>This section is reached using an internal link.</p>
+
+        <a href="#top" class="top-link">
+            Back to Top
+        </a>
+    </div>
+
+</body>
+</html>
